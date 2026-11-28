@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-🔭 &nbsp;I'm currently working on **Multiplayer horror game**  
+🔭 &nbsp;I'm currently working on **a Multiplayer horror game**  
 🌱 &nbsp;I'm currently learning **C#, SQL,HTML CSS**  
 💬 &nbsp;Ask me about **anything love to connect with other devs**
 
